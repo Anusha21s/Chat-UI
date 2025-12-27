@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Speakbee UI – Mixed Gradient</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  min-height:100vh;
+  font-family:Arial, sans-serif;
+  background: linear-gradient(135deg,#7b5cff,#c7b8ff);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* Layout */
+.wrapper{
+  display:flex;
+  gap:30px;
+}
+
+/* LEFT CHAT */
+.chat{
+  width:360px;
+  height:620px;
+  background:#ffffff;
+  border-radius:22px;
+  box-shadow:0 30px 60px rgba(0,0,0,0.25);
+  display:flex;
+  flex-direction:column;
+  overflow:hidden;
+}
+
+/* Header */
+.header{
+  background:#7b5cff;
+  color:white;
+  text-align:center;
+  padding:22px;
+}
+.header img{
+  width:55px;
+  height:55px;
+  border-radius:50%;
+  margin:12px 0;
+}
+.header p{
+  font-size:13px;
+  opacity:0.9;
+}
+
+/* Messages */
+.messages{
+  flex:1;
+  padding:16px;
+  background:#fafafa;
+}
+
+.date{
+  text-align:center;
+  font-size:12px;
+  color:#888;
+  margin-bottom:12px;
+}
+
+/* Bubbles */
+.bot{
+  background:#fff;
+  padding:12px;
+  border-radius:14px 14px 14px 4px;
+  width:80%;
+  font-size:14px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+.user{
+  background:#7b5cff;
+  color:white;
+  padding:10px 14px;
+  border-radius:16px 16px 4px 16px;
+  font-size:13px;
+  margin-top:14px;
+  display:inline-block;
+}
+
+/* Buttons */
+.actions{
+  margin-top:14px;
+}
+.actions button{
+  width:100%;
+  padding:10px;
+  margin-top:8px;
+  border-radius:20px;
+  border:1px solid #7b5cff;
+  background:white;
+  color:#7b5cff;
+  cursor:pointer;
+}
+
+/* Input */
+.input{
+  display:flex;
+  padding:12px;
+  border-top:1px solid #ddd;
+}
+.input input{
+  flex:1;
+  padding:10px;
+  border-radius:20px;
+  border:1px solid #ccc;
+  outline:none;
+}
+
+/* RIGHT SIDE */
+.side{
+  width:300px;
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+}
+
+/* Cards */
+.card{
+  background:white;
+  border-radius:16px;
+  padding:14px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.15);
+  font-size:14px;
+}
+
+.voice{
+  background:#f3efff;
+}
+
+.call{
+  background:#7b5cff;
+  color:white;
+  text-align:center;
+}
+
+.activity{
+  display:flex;
+  justify-content:space-between;
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <!-- LEFT CHAT -->
+  <div class="chat">
+    <div class="header">
+      <h3>Speakbee</h3>
+      <img src="https://i.pravatar.cc/100">
+      <p>We will reply as soon as we can<br>
+      Ask us anything, or share your feedback.</p>
+    </div>
+
+    <div class="messages">
+      <div class="date">22 May</div>
+
+      <div class="bot">
+        👋 Hey here! Want to connect with an expert to talk through our pricing?
+      </div>
+
+      <div class="actions">
+        <button>Find more about pricing!</button>
+        <button>Talk to an expert!</button>
+      </div>
+
+      <div class="user">
+        Hey here! Want to connect with an expert?
+      </div>
+    </div>
+
+    <div class="input">
+      <input placeholder="Lorem ipsum dolor sit amet...">
+    </div>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="side">
+    <div class="card voice">🔊 Voice message – 0:06</div>
+
+    <div class="card">
+      👨 Gregg Martin<br>
+      <small>Dr. Therapist, Speech Therapist</small>
+    </div>
+
+    <div class="card call">📞 Call – 18:31</div>
+    <div class="card call">📹 Missed video call – 18:31</div>
+
+    <div class="card activity">
+      🐾 Activity Name
+      <small>Indoor</small>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
